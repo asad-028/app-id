@@ -1,2 +1,2 @@
-google.com, pub-ca-app-pub-8195810477601744~9927763695, DIRECT,
+google.com, pub-8195810477601744, DIRECT,
 f08c47fec0942fa0
